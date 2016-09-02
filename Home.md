@@ -1,4 +1,4 @@
-* Instalace a konfigurace
+* [Instalace a konfigurace](Instalace)
 * Vytvoření šablony
 * Vrácení příspěvků
 * Vrácení příspěvku
